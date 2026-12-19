@@ -58,22 +58,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. SECTION LECTEUR VIDÉO (CLIP YOUTUBE) */}
-      <section id="listen" className="max-w-4xl mx-auto px-6 py-16 text-center">
-        <h2 className="text-2xl md:text-3xl font-bold uppercase tracking-wider mb-8">
-          On youtube
-        </h2>
-        <div className="aspect-video w-full overflow-hidden rounded-lg shadow-2xl">
-          <iframe
-            className="h-full w-full"
-            src="https://www.youtube.com/watch?v=JBMpY_uKNTc"
-            title="Clip Vidéo"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      </section>
-
       <Footer/>
     </main>
   );
