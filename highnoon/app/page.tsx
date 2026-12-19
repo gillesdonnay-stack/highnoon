@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Footer from "./footer";
+import BandPicture from "/public/band.jpg";
 
 export default function Home() {
   const videoUrl = "/bannervideo.mp4"; 
@@ -53,7 +54,7 @@ export default function Home() {
 
         <div>
           <Image
-            src="/band.jpg"
+            src={BandPicture}
             alt="High Noon BXL"
             className="rounded-lg shadow-lg"
           />

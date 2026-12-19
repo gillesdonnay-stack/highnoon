@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image"; 
+import LogoImage from "/public/highNoon_logo.jpg";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -58,7 +59,7 @@ export default function Header() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link href="/" className="text-xl font-bold text-gray-900">
-              <Image src="/highNoon_logo.jpg" alt="High Noon Logo" quality={75} height={64} width={64} />
+              <Image src={LogoImage} alt="High Noon Logo" quality={75} height={128} width={128} />
             </Link>
           </div>      
         

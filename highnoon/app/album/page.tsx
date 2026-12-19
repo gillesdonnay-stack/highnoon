@@ -1,11 +1,17 @@
 import Image from "next/image";
 import Footer from "./../footer";
+import AlbumCover from "/public/From_dust_and_sand_album_cover.jpeg";
+import DrawningImage from "/public/470233472_122170291142263580_5552308289596326640_n.jpg";
+import LucienImage from "/public/01_Lucien.png";
+import RemiImage from "/public/01_remi.png";
+import NadiaImage from "/public/01_nadia.png";
+import GillesImage from "/public/01_gilles.png";
 
 const bandMembers = [
-  { image: "/01_Lucien.png", label: "Lucien" },
-  { image: "/01_remi.png", label: "Rémi" },
-  { image: "/01_nadia.png", label: "Nadia" },
-  { image: "/01_gilles.png", label: "Gilles" },
+  { image: LucienImage, label: "Lucien" },
+  { image: RemiImage, label: "Rémi" },
+  { image: NadiaImage, label: "Nadia" },
+  { image: GillesImage, label: "Gilles" },
 ];
 
 export default function Home() {
@@ -19,7 +25,7 @@ export default function Home() {
         <section id="listen" className="relative py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="relative aspect-square w-full overflow-hidden rounded-lg shadow-2xl border border-zinc-800">
             <Image
-              src="/From_dust_and_sand_album_cover.jpeg" // Placez votre image dans public/images/
+              src={AlbumCover}
               alt="Pochette du nouveau single"
               fill
               className="object-cover"
@@ -71,7 +77,7 @@ export default function Home() {
             Graphical experience
           </h2>
           <div className="aspect-video w-full rounded-xl overflow-hidden border border-zinc-800 shadow-lg">
-            <Image src="/470233472_122170291142263580_5552308289596326640_n.jpg" alt="Graphical experience" />
+            <Image src={DrawningImage} alt="Graphical experience" />
           </div>
         </section>
 
