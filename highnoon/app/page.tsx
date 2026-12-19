@@ -35,7 +35,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="border-2 border-white px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition"
               >
-              Listen Now
+              Listen here
           </a>
         </div>
       </section>
