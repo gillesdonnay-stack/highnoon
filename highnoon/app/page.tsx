@@ -29,10 +29,12 @@ export default function Home() {
             OUT NOW!
           </p>
           <a
-            href="#listen"
-            className="border-2 border-white px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition"
-          >
-            Listen Now
+              href="https://open.spotify.com/album/5NYYjYvPJUZOYUZEn4KlNm?si=pgsoeJjQQxKPEqDBQDH5PQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-2 border-white px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition"
+              >
+              Listen Now
           </a>
         </div>
       </section>
