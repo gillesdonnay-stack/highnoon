@@ -48,9 +48,6 @@ export default function Home() {
         <p className="text-lg md:text-xl leading-relaxed text-neutral-300">
           Experience musicians that have played in a hell loads of bands and deeply dedicated to make you rock !
         </p>
-        <blockquote className="pt-8 italic text-2xl font-serif text-white">
-          “Looking for something good to say”
-        </blockquote>
 
         <div>
           <Image

@@ -60,49 +60,34 @@ export default function Home() {
               Physical album & digital release available now
             </h2>
             <p className="text-lg text-zinc-300 leading-relaxed">
-              Some text to introduce the album, the band, and their musical journey. This section can include a brief biography, influences, and what makes this release special.
+                We'd like to thank @immysiddiqi at @studiosixbxl, our engineer sound wizard for his remarkable dedication and passion. @mariatriana_mastering for bringing a stunning mastering coat as the final touch, @manuheadessine for the dazzling illustrations covers on the physical CDs.            
             </p>
-            <blockquote className="pt-6 border-t border-zinc-800">
-              <p className="text-2xl italic font-serif text-white">
-                « 70's energy »
-              </p>
-              <footer className="mt-2 text-sm text-zinc-400">— from someone</footer>
-            </blockquote>
           </div>
         </section>
 
-        {/* 4. CLIP VIDÉO */}
-        <section className="py-20 px-6 max-w-5xl mx-auto text-center space-y-8">
-          <h2 className="text-3xl font-black uppercase tracking-wider">
-            Graphical experience
-          </h2>
-          <div className="aspect-video w-full rounded-xl overflow-hidden border border-zinc-800 shadow-lg">
-            <Image src={DrawningImage} alt="Graphical experience" />
-          </div>
-        </section>
 
         {/* 5. GALERIE PHOTOS */}
         <section className="py-12 px-6 max-w-6xl mx-auto">
-  <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-    {bandMembers.map((bandMember, index) => (
-      <div key={index} className="flex flex-col gap-2">
-        {/* Texte au-dessus de l'image */}
-        <h3 className="text-sm font-medium text-zinc-200">
-          {bandMember.label}
-        </h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {bandMembers.map((bandMember, index) => (
+            <div key={index} className="flex flex-col gap-2">
+                {/* Texte au-dessus de l'image */}
+                <h3 className="text-md font-medium text-amber-400">
+                {bandMember.label}
+                </h3>
 
-        <div className="relative aspect-[3/4] overflow-hidden rounded-lg bg-zinc-900">
-          <Image
-            src={bandMember.image}
-            alt={`Photo du groupe ${index + 1}`}
-            fill
-            className="object-cover hover:scale-105 transition duration-500"
-          />
+                <div className="relative aspect-[3/4] overflow-hidden rounded-lg bg-zinc-900">
+                <Image
+                    src={bandMember.image}
+                    alt={`Photo du groupe ${index + 1}`}
+                    fill
+                    className="object-cover hover:scale-105 transition duration-500"
+                />
+                </div>
+            </div>
+            ))}
         </div>
-      </div>
-    ))}
-  </div>
-</section>
+        </section>
 
       </main>
 
