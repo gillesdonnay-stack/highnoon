@@ -30,7 +30,7 @@ export default function Home() {
             OUT NOW!
           </p>
           <a
-              href="https://open.spotify.com/album/5NYYjYvPJUZOYUZEn4KlNm?si=pgsoeJjQQxKPEqDBQDH5PQ"
+              href="https://highnoonband.bandcamp.com/album/from-dust-and-sand"
               target="_blank"
               rel="noopener noreferrer"
               className="border-2 border-white px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition"
