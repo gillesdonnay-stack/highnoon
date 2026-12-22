@@ -1,13 +1,3 @@
-import type { MetadataRoute } from "next";
-
-const BASE_URL = "https://highnoon-red.vercel.app/";
-
-export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: `${BASE_URL}/sitemap.xml`,
-  };
+export default function robots() {
+  return { rules: { userAgent: "*", allow: "/" }, sitemap: "https://vercel.app" };
 }

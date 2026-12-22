@@ -20,12 +20,14 @@ const jsonLd = {
       "addressCountry": "BE"
     }
   },
-  "logo": "https://highnoon-red.vercel.app/highNoon_logo.jpg",
-  "image": "https://highnoon-red.vercel.app/band.jpg",
+  "logo": "/highNoon_logo.jpg",
+  "image": "/band.jpg",
   "album": {
     "@type": "MusicAlbum",
     "name": "from Dust and Sand",
     "albumReleaseType": "https://schema.org",
+    "datePublished": "2026-06-16",
+    "numTracks": 9,
     "byArtist": {
       "@type": "MusicGroup",
       "name": "High Noon BXL"
@@ -63,6 +65,8 @@ export default function Home() {
           muted
           playsInline
           className="absolute inset-0 h-full w-full object-cover opacity-60"
+          poster="/band.jpg"
+          aria-hidden="true"
         >
           <source src={videoUrl} type="video/mp4" />
         </video>
@@ -98,7 +102,7 @@ export default function Home() {
         <div>
           <Image
             src={BandPicture}
-            alt="High Noon BXL"
+            alt="High Noon BXL, modern blues rock band based in Brussels, Belgium, band members"
             className="rounded-lg shadow-lg"
           />
         </div>
