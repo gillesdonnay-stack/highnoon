@@ -99,7 +99,7 @@ export default function Home() {
             </h1>
             <div>
               <a
-                href="https://bandcamp.com"
+                href="https://highnoonband.bandcamp.com/album/from-dust-and-sand"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-white text-black font-bold uppercase tracking-wider px-8 py-4 rounded-full hover:bg-amber-400 transition"
